@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(robocopy:*)",
+      "Bash(xcopy:*)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\assets\\logo/**)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\assets\\logo/**)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\assets\\logo/**)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\assets\\projects/**)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\components/**)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\views/**)",
+      "Read(C:\\Users\\billy\\Documents\\PROG_PROJECTS\\site_web_portfolio_billy\\src\\components/**)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

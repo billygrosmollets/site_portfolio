@@ -1,6 +1,7 @@
 <template>
   <section id="hero" class="hero">
-    <div class="hero-content">
+    <div class="container">
+      <div class="hero-content">
       <div class="hero-text">
         <h1 class="hero-title">
           <span class="highlight">Clément</span> Billy
@@ -31,6 +32,7 @@
         <img src="/src/assets/p.svg" alt="Clément Billy" class="profile-image" />
       </div>
     </div>
+    </div>
   </section>
 </template>
 
@@ -46,29 +48,27 @@ export default {
   display: flex;
   align-items: center;
   position: relative;
-  margin-top: 25vh;
+  padding: 6rem 0;
 }
 
 .hero-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 4rem;
+  gap: 8rem;
   align-items: center;
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 3rem;
 }
 
 .hero-text {
   animation: slideInDown 0.8s ease-out;
+  text-align: left;
 }
 
 .hero-title {
-  font-size: 4rem;
+  font-size: 6rem;
   font-weight: 700;
   line-height: 1.1;
-  margin-bottom: 1rem;
+  margin: 0 0 1rem 0;
   color: var(--text-primary);
 }
 
@@ -119,7 +119,7 @@ export default {
 }
 
 .profile-image {
-  width: 31.25rem;
+  width: 30rem;
   height: auto;
   max-width: 100%;
   border-radius: 20px;
